@@ -1,0 +1,140 @@
+{
+  "phone": "573223361560",
+  "city": "Neiva, Huila",
+  "domain": "https://parrilla-grill-neiva.reedyrosemary64.chatgpt.site",
+  "ig": "https://www.instagram.com/parrila_grill_neiva/",
+  "fb": "https://www.facebook.com/share/1VuDjZTRnF/?mibextid=wwXIfr",
+  "menus": [
+    {
+      "name": "Tradición Parrillera",
+      "desc": "Una combinación de cortes clásicos y sabores auténticos que celebra la esencia de los asados al barril.",
+      "items": [
+        "Punta de anca.",
+        "Bondiola de cerdo.",
+        "Chorizo o morcilla.",
+        "Papa salada.",
+        "Guacamole de la casa."
+      ]
+    },
+    {
+      "name": "Sabor y Textura",
+      "desc": "Una combinación que reúne la suavidad del lomo de res con la textura crocante de la panceta.",
+      "items": [
+        "Lomo de res.",
+        "Panceta crocante.",
+        "Chorizo o morcilla.",
+        "Papa salada.",
+        "Guacamole de la casa."
+      ]
+    },
+    {
+      "name": "BBQ al Barril",
+      "desc": "El carácter del barril y el sabor de las costillas BBQ se encuentran en una propuesta irresistible.",
+      "items": [
+        "Costillas BBQ.",
+        "Punta de anca.",
+        "Papa salada.",
+        "Chorizo o morcilla.",
+        "Guacamole de la casa."
+      ]
+    }
+  ],
+  "prices": [
+    "$44.000",
+    "$54.000"
+  ],
+  "events": [
+    [
+      "Cumpleaños",
+      "Celebra un nuevo año de vida compartiendo buenos sabores con las personas que más quieres."
+    ],
+    [
+      "Bodas",
+      "Una propuesta gastronómica especial para acompañar uno de los momentos más importantes de tu vida."
+    ],
+    [
+      "Eventos empresariales",
+      "Una experiencia diferente para reuniones, integraciones y celebraciones corporativas."
+    ],
+    [
+      "Reuniones familiares",
+      "Disfruta del sabor del barril mientras compartes tiempo de calidad con tus seres queridos."
+    ],
+    [
+      "Eventos privados",
+      "Encuentros especiales, celebraciones y reuniones con amigos."
+    ],
+    [
+      "Otras celebraciones",
+      "Consulta con nosotros las posibilidades para tu próximo evento."
+    ]
+  ],
+  "faq": [
+    [
+      "¿Cuál es el mínimo de personas para contratar el servicio?",
+      "Realizamos eventos para un mínimo de 12 personas."
+    ],
+    [
+      "¿Cuánto cuesta el servicio por persona?",
+      "$44.000 sin entrada y $54.000 con entrada, para cualquiera de las tres opciones del menú."
+    ],
+    [
+      "¿Cómo puedo reservar una fecha?",
+      "Debes consultar la disponibilidad y realizar un anticipo del 50 % del valor total del evento."
+    ],
+    [
+      "¿Cuándo se paga el saldo restante?",
+      "El saldo deberá pagarse en efectivo el día del evento."
+    ],
+    [
+      "¿Puedo elegir varias entradas?",
+      "Sí. Las entradas podrán servirse en diferentes momentos y el valor final dependerá de las opciones y cantidades seleccionadas."
+    ],
+    [
+      "¿Qué sucede si cancelo o reprogramo mi evento?",
+      "El anticipo no es reembolsable. Debes informar con al menos cinco días de anticipación. El anticipo podrá utilizarse durante un año, contado desde la fecha originalmente reservada."
+    ],
+    [
+      "¿Qué necesita tener el lugar del evento?",
+      "Iluminación adecuada, espacio suficiente para trabajar y suministro de agua potable."
+    ],
+    [
+      "¿Prestan servicio fuera de Neiva?",
+      "Sí. Los eventos fuera del casco urbano de Neiva tendrán un costo adicional de transporte."
+    ],
+    [
+      "¿Los invitados deben estar presentes a la hora acordada?",
+      "Sí. La puntualidad es fundamental para garantizar una buena experiencia gastronómica."
+    ],
+    [
+      "¿Cuál es el horario de atención?",
+      "Puedes contactarnos por WhatsApp para consultar nuestra disponibilidad y coordinar tu próximo evento."
+    ]
+  ],
+  "experience": [
+    [
+      "Cocción al barril",
+      "Preparaciones que resaltan el sabor, la textura y el carácter de nuestros cortes."
+    ],
+    [
+      "Cortes seleccionados",
+      "Una propuesta gastronómica que combina diferentes cortes de res y cerdo."
+    ],
+    [
+      "Preparaciones artesanales",
+      "El toque de la casa presente en cada plato."
+    ],
+    [
+      "Experiencias para compartir",
+      "Servicio pensado para disfrutar celebraciones con familiares, amigos y compañeros."
+    ]
+  ],
+  "starters": [
+    "Morcilla con arepa",
+    "Choriperro",
+    "Taco de cerdo"
+  ],
+  "general": "Hola, Parrilla Grill Neiva. Estuve visitando su página web y me gustaría conocer más sobre sus servicios de asados al barril.",
+  "quote": "¡Hola, Parrilla Grill Neiva! Estoy interesado en contratar sus servicios para un evento. Me gustaría recibir información sobre disponibilidad y cotización.",
+  "hours": "Atención y eventos bajo reserva. Consulta nuestra disponibilidad por WhatsApp."
+}

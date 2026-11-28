@@ -1,0 +1,18 @@
+{
+  "name": "parrilla-grill-neiva",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de Parrilla Grill Neiva: asados al barril para eventos.",
+  "scripts": {
+    "build": "python build.py",
+    "start": "python -m http.server 8000 --directory dist",
+    "preview": "npx --yes serve dist -p 8000"
+  },
+  "keywords": [
+    "parrilla",
+    "grill",
+    "neiva",
+    "asados",
+    "catering"
+  ]
+}
